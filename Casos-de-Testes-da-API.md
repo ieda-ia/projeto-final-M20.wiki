@@ -31,7 +31,7 @@ Baseado na ISO-29119-3.
 | **Rastreabilidade** | RF01 |
 | **Pré-Condições**| - Acessar a documentação Swagger para realização dos testes: <br> http://localhost:3006/api-docs/ <br> - Preencher o parâmetro nomeUsuario |
 | **Passos**       | **Ação**                                              | **Resultados Esperados**                                                                       |
-|------------------|-------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+|-----------------|-------------------------------------------------------|-----------------------------------------------------------------------------------------------|
 | Passo 1          | Executar a requisição com método POST com a rota: /#/Treinos/post_api_treinos_gerar e preencher o Nome | Parâmetro preenchido.                                    |
 | Passo 2          | Clicar no botão para executar gerar o treino personalizado | Sem informar o objetivo do treino, nível de dificuldade e duração do treino, o aplicativo deve apresentar mensagem de que é necessário preencher os campos obrigatórios. |
 | Passo 3          | Verificar a resposta da requisição                     | O retorno deve ser o status 400 -- Bad request (Parâmetros obrigatórios)                      |
