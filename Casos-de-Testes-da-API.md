@@ -48,7 +48,7 @@ Baseado na ISO-29119-3.
 | **Rastreabilidade** | RF01 |
 | **Pré-Condições**| - Acessar a documentação Swagger para realização dos testes: <br> http://localhost:3006/api-docs/ <br> - Campos obrigatórios preenchidos |
 | **Passos**       | **Ação**                                                     | **Resultados Esperados**               |
-|------------------|--------------------------------------------------------------|----------------------------------------|
+|----------------|--------------------------------------------------------------|----------------------------------------|
 | Passo 1          | Ainda na requisição com método POST com a rota: /#/Treinos/post_api_treinos_gerar preencher o Nome e os demais campos obrigatórios | Todos os campos obrigatórios preenchidos. |
 | Passo 2          | Clicar no botão para executar e gerar o treino personalizado | O formulário foi submetido para geração do treino.                            |
 | **Pós-Condições**| Após envio do formulário foi gerado gerou e apresentado o treino para o usuário. |
@@ -81,7 +81,7 @@ Baseado na ISO-29119-3.
 | **Rastreabilidade** | RF02 |
 | **Pré-Condições**| Não se aplica |
 | **Passos**       | **Ação**                                                      | **Resultados Esperados**                          |
-|------------------|---------------------------------------------------------------|--------------------------------------------------|
+|----------------|---------------------------------------------------------------|--------------------------------------------------|
 | Passo 1          | - Executar a requisição com método POST com a rota: /#/IMC/post_api_imc_calcular | - Resposta contendo o status 200 - IMC calculado com sucesso <br> - Informar o peso, a altura e a idade do usuário <br> - Deve retornar o cálculo do IMC informando a classificação do usuário conforme esse resultado e algumas recomendações de saúde. |
 | Passo 2          | Executar a mesma requisição, desta vez informando o nome do usuário junto com o peso, altura e idade. |                                                  |
 | **Pós-Condições**| Relatório com cálculo do IMC apresentado para o usuário        |
